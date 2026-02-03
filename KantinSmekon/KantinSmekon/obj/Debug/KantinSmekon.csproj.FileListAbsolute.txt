@@ -1,0 +1,16 @@
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\bin\Debug\KantinSmekon.exe.config
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\bin\Debug\KantinSmekon.exe
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\bin\Debug\KantinSmekon.pdb
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.FormKategori.resources
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.FormLaporan.resources
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.FormLogin.resources
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.FormMenu.resources
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.FormTransaksi.resources
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.MainMenu.resources
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.Properties.Resources.resources
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.csproj.GenerateResource.cache
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.exe
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.pdb
+C:\Users\Lenovo\source\repos\KantinSmekon\KantinSmekon\obj\Debug\KantinSmekon.exe.config
